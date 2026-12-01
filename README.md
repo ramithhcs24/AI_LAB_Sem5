@@ -1,3 +1,3 @@
-# AI_LAB_Sem5
+# AI_LAB_5T
 # Ramith H
 # 1WN24CS222
